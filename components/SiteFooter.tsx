@@ -29,6 +29,7 @@ export function SiteFooter({ settings }: { settings: SiteSettings | null }) {
       <div className="footer-inner">
         <p className="footer-mark">{settings?.siteName ?? "Enrika Creates"}</p>
         <div className="footer-links">
+          <a href="https://smallgorillacreative.com/story-services">Story services</a>
           {links.length > 0 ? (
             links.map((link) => (
               <a
