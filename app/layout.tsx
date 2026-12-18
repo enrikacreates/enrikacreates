@@ -29,7 +29,7 @@ import "./globals.css";
 export const metadata: Metadata = {
   title: "Enrika Creates",
   description:
-    "I design storytelling experiences people love using.",
+    "I design storytelling experiences people love.",
   metadataBase: new URL(SITE_URL),
   alternates: { canonical: "/" },
   openGraph: {
@@ -38,7 +38,7 @@ export const metadata: Metadata = {
     siteName: "Enrika Creates",
     title: "Enrika Creates",
     description:
-      "I design storytelling experiences people love using.",
+      "I design storytelling experiences people love.",
     /* Without this, a shared link gets whichever image the crawler happens to
        find first, which was a project poster -- a card for one piece of work
        standing in for the whole site. The hero collage is the thing that
@@ -58,7 +58,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Enrika Creates",
     description:
-      "I design storytelling experiences people love using.",
+      "I design storytelling experiences people love.",
     images: ["/assets/hero/share.jpg"],
   },
 };
