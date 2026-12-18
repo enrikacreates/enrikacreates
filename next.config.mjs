@@ -30,13 +30,6 @@ const nextConfig = {
   async redirects() {
     return [
       { source: "/work", destination: "/#work", permanent: false },
-      // Story services live on Small Gorilla, so wording and prices only
-      // change in one place. This address still works for anyone who has it.
-      {
-        source: "/story-services",
-        destination: "https://smallgorillacreative.com/story-services",
-        permanent: false,
-      },
     ];
   },
 };

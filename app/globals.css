@@ -3272,8 +3272,7 @@ body.detail-open {
 
 .footer-links {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.75rem 2rem;
+  gap: 2rem;
 }
 
 .footer-links a {
