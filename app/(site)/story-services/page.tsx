@@ -22,13 +22,13 @@ export const metadata: Metadata = {
     type: "website",
     url: "/story-services",
     siteName: "Enrika Creates",
-    title: "Help your people tell the stories that matter",
+    title: "Tell stories that matter",
     description: DESCRIPTION,
     images: ["/assets/hero/share.jpg"],
   },
   twitter: {
     card: "summary_large_image",
-    title: "Help your people tell the stories that matter",
+    title: "Tell stories that matter",
     description: DESCRIPTION,
     images: ["/assets/hero/share.jpg"],
   },
@@ -142,27 +142,28 @@ export default function StoryServicesPage() {
         </header>
 
         <section className={`${s.wrap} ${s.hero}`}>
-          <div className={s.heroText}>
-            <p className={s.eyebrow}>Story services</p>
-            <h1>Help your people tell the stories that matter.</h1>
-            <p className={s.lead}>
-              Everything is story, and stories are how we connect. I help
-              leaders and teams find theirs, shape them and share them, until
-              story is part of how you work.
-            </p>
-            <div className={s.actions}>
-              <BookLink>Book a 30-minute call</BookLink>
-              <a href="#ways" className={`${s.btn} ${s.soft}`}>
-                See the ways to work together
-              </a>
-            </div>
+          <p className={s.kicker}>Story services</p>
+          <h1>Tell stories that matter.</h1>
+          <p className={s.lead}>
+            Stories are how we connect. Let’s find yours, shape it and share it
+            with the people who need to hear it.
+          </p>
+          <div className={s.actions}>
+            <BookLink>Book a call</BookLink>
+            <a href="#ways" className={`${s.btn} ${s.soft}`}>
+              See how it works
+            </a>
           </div>
-          <svg className={s.net} viewBox="-6 -8 142 118" aria-hidden="true">
-            <circle cx="77" cy="30" r="26" />
-            <path d="M8 100L55 51M53 47C43 25 64 3 88 9C107 14 108 35 93 48C80 59 59 59 53 47ZM99 41C121 56 124 82 108 98C86 92 64 78 55 51M70 56C80 72 94 86 108 98M88 51C98 64 106 82 108 98M62 66C80 72 100 68 115 58M76 82C92 84 106 80 119 74M77 17L80 27L90 30L80 33L77 43L74 33L64 30L74 27Z" />
-            <path d="M24 14L26 20L32 22L26 24L24 30L22 24L16 22L22 20ZM36 44L37.2 47.8L41 49L37.2 50.2L36 54L34.8 50.2L31 49L34.8 47.8ZM8 46L9 49L12 50L9 51L8 54L7 51L4 50L7 49Z" />
-          </svg>
         </section>
+        {/* The last frame of the home page reveal, so this page grows from the same garden. */}
+        {/* eslint-disable-next-line @next/next/no-img-element */}
+        <img
+          className={s.garden}
+          src="/assets/hero/garden-open.webp"
+          alt="Enrika smiling in a collage garden of big green leaves, with a typewriter, a camera, a sewing machine and a hummingbird"
+          width={1280}
+          height={720}
+        />
       </div>
 
       <section id="ways" className={`${s.wrap} ${s.section}`}>
@@ -223,7 +224,7 @@ export default function StoryServicesPage() {
               <strong>$250</strong> <span>an hour</span>
             </p>
             <p>Book one hour, or come back whenever you need another.</p>
-            <BookLink soft>Book a call about coaching</BookLink>
+            <BookLink soft>Ask about coaching</BookLink>
           </div>
         </div>
       </section>
@@ -236,7 +237,7 @@ export default function StoryServicesPage() {
       <section className={`${s.wrap} ${s.close}`}>
         <h2>Not sure where to start?</h2>
         <p>Tell me what you’re working on, and we’ll find what fits.</p>
-        <BookLink>Book a 30-minute call</BookLink>
+        <BookLink>Book a call</BookLink>
       </section>
     </main>
   );
